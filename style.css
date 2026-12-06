@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8efdf;
+  color: #30452b;
+  margin: 0;
+  padding: 30px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+main {
+  max-width: 500px;
+  margin: auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.pet-image-container {
+  text-align: center;
+}
+
+.pet-image {
+  width: 100%;
+  max-width: 300px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.dashboard {
+  padding: 20px 0;
+  line-height: 2;
+}
+
+/* Happiness progress bar */
+.happiness-track {
+  background-color: #dddddd;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.happiness-bar {
+  background-color: #65a844;
+  height: 100%;
+  width: 50%;
+  transition: width 0.3s;
+}
+
+/* Messages from the pet */
+.pet-message {
+  background-color: #fff3cd;
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Action buttons */
+.button-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.button-container button {
+  padding: 12px;
+  background-color: #456b36;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.button-container button:hover {
+  background-color: #30452b;
+  transform: scale(1.03);
+}
