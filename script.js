@@ -122,3 +122,15 @@ document.querySelector(".exercise-button")
       // Intentionally delay execution for 300ms
     }
   });
+  // Project 4: Load JSON data
+document.querySelector('#load-data').addEventListener('click', async () => {
+  const output = document.querySelector('#data-output');
+
+  try {
+    const response = await fetch('data.json');
+    const data = await response.json();
+    output.textContent = data.message;
+  } catch (error) {
+    output.textContent = 'Sorry, the data could not be loaded.';
+  }
+});
