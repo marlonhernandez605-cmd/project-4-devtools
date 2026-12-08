@@ -92,3 +92,24 @@ main {
   background-color: #30452b;
   transform: scale(1.03);
 }
+/* Project 4: Mobile layout improvements */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  padding: 10px;
+}
+
+main {
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.pet-image {
+  height: auto;
+}
